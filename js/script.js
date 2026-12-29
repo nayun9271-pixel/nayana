@@ -376,30 +376,30 @@ const content = {
 
     <section class="content-card">
 <form class="contact-form" id="contact-form"
-action="https://formsubmit.co/nayana123.py@gmail.com"
+action="https://api.web3forms.com/submit"
 method="POST">
 
-<input type="hidden" name="_subject" value="New Contact Message">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_template" value="table">
+<input type="hidden" name="access_key" value="83fca96a-655c-4f78-bcbf-40561901a5df">
+
+<input type="hidden" name="subject" value="New Contact Message">
         <div class="field">
           <label for="visitor-name">Your Name</label>
           <input type="text" id="visitor-name"
-          name="visitor-name"
+          name="name"
             placeholder="Enter your name" required>
         </div>
 
         <div class="field">
           <label for="visitor-email">Your Email</label>
           <input type="email" id="visitor-email"
-          name="visitor-email"
+          name="email"
             placeholder="Enter your email" required>
         </div>
 
         <div class="field">
           <label for="visitor-message">Message</label>
           <textarea id="visitor-message"
-            name="visitor-message"
+            name="message"
             placeholder="Write your message" required></textarea>
         </div>
 
