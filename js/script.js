@@ -8,7 +8,7 @@ const navItems = [
   ["Resume", "resume.html", "resume"],
   ["Contact", "contact.html", "contact"]
 ];
-
+ 
 const page = document.body.dataset.page || "index";
 
 const header = document.getElementById("site-header");
