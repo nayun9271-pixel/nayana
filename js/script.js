@@ -407,9 +407,16 @@ method="POST">
           Submit
         </button>
 
-        <p class="form-message" id="form-message"></p>
+      <p class="form-message" id="form-message"></p>
+</form>
 
-      </form>
+<div class="contact-profiles">
+  <h3>Connect With Me</h3>
+  <p>Email: <a href="mailto:nayana123.py@gmail.com">nayana123.py@gmail.com</a></p>
+  <p>GitHub: <a href="https://github.com/nayun9271-pixel" target="_blank">My GitHub Profile</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/nayana-m-70320633a" target="_blank">My LinkedIn Profile</a></p>
+</div>
+
     </section>
   `
 };
