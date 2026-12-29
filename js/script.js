@@ -7,7 +7,7 @@ const navItems = [
   ["Projects", "projects.html", "projects"],
   ["Resume", "resume.html", "resume"],
   ["Contact", "contact.html", "contact"]
-];
+]; 
 
 const page = document.body.dataset.page || "index";
 
