@@ -376,7 +376,7 @@ const content = {
 
     <section class="content-card">
 <form class="contact-form" id="contact-form"
-action="https://api.web3forms.com/submit"
+action="https://api.web3forms.com/submit" 
 method="POST">
 
 <input type="hidden" name="access_key" value="83fca96a-655c-4f78-bcbf-40561901a5df">
