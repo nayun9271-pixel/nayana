@@ -365,8 +365,14 @@ const content = {
     </div>
 
     <section class="content-card">
-
-    <form class="contact-form" id="contact-form" action="save_message.php" method="POST">  
+      <form class="contact-form" id="contact-form"
+      action="https://formsubmit.co/nayun0271@gmail.com"
+      method="POST">
+      
+      <input type="hidden" name="_subject" value="New Contact Message">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+     
         <div class="field">
           <label for="visitor-name">Your Name</label>
           <input type="text" id="visitor-name"
